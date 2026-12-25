@@ -31,6 +31,7 @@ python3 -m http.server
 
 ```
 index.html        Home page (name, photo, about me)
+404.html           Shown for any missing URL (root-absolute asset paths only)
 blog.html          Blog index — lists every post from js/posts.js
 blogs/             One HTML file per blog post — see blogs/README.md
 css/               Shared + page-specific stylesheets — see css/README.md

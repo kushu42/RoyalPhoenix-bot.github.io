@@ -773,3 +773,22 @@ body.light-mode .ttt-cell.winning-cell {
     transition: none;
   }
 }
+
+/* 404 page */
+.not-found {
+  display: block;
+  max-width: 760px;
+  text-align: center;
+}
+
+.not-found h1 {
+  margin: 0 0 1.5rem;
+  color: var(--accent);
+  font-family: var(--font-heading);
+  font-size: clamp(2.75rem, 11vw, 6rem);
+  line-height: 1.1;
+}
+
+.not-found .marvin-bounty {
+  margin-bottom: 1.5rem;
+}
