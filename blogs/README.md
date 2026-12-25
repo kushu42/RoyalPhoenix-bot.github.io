@@ -1,7 +1,7 @@
 # blogs/
 
-One HTML file per blog post. `sample-post.html` is both a real sample post
-and the template to copy for new ones.
+One HTML file per blog post. `sample-post.html` is not a post, just the
+template to copy for new ones.
 
 ## Publishing a new post
 
