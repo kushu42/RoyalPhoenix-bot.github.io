@@ -1,4 +1,4 @@
-# RoyalPhoenix-bot.github.io
+# kushu42.github.io
 
 Kushagra Sharma's personal site — a home page and a small blog, built as
 plain static HTML/CSS/JS (no build step, no framework) and served by
